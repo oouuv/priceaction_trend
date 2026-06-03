@@ -1,0 +1,73 @@
+site_name: AL Brooks 价格行为 - 第一卷 趋势篇
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.expand
+    - navigation.index
+    - toc.follow
+    - search.suggest
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切换深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切换浅色模式
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - admonition
+  - footnotes
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+nav:
+  - 首页: index.md
+  - 题献: chapters/ch00b-dedication.md
+  - 致谢: chapters/ch00c-acknowledgments.md
+  - 术语列表: chapters/ch00d-terminology.md
+  - 序言: chapters/ch00e-introduction.md
+  - 第1章 价格行为的频谱: chapters/ch01-spectrum.md
+  - 第2章 趋势棒: chapters/ch02-trend-bars.md
+  - 第3章 突破、交易区间: chapters/ch03-breakout-trading-range.md
+  - 第4章 棒线基础: chapters/ch04-bar-basics.md
+  - 第5章 反转棒: chapters/ch05-reversal-bars.md
+  - 第6章 信号棒其他类型: chapters/ch06-signal-bars-other.md
+  - 第7章 外包棒: chapters/ch07-outside-bars.md
+  - 第8章 收盘价的重要性: chapters/ch08-close-importance.md
+  - 第9章 ETF和倒数图表: chapters/ch09-etf.md
+  - 第10章 二次入场: chapters/ch10-second-entry.md
+  - 第11章 迟到和错过的入场: chapters/ch11-late-missed-entry.md
+  - 第12章 形态演变: chapters/ch12-pattern-evolution.md
+  - 第13章 趋势线: chapters/ch13-trend-lines.md
+  - 第14章 趋势通道线: chapters/ch14-trend-channel-lines.md
+  - 第15章 通道: chapters/ch15-channels.md
+  - 第16章 微型通道: chapters/ch16-micro-channels.md
+  - 第17章 水平线: chapters/ch17-horizontal-lines.md
+  - 第18章 趋势交易范例: chapters/ch18-trend-trading.md
+  - 第19章 趋势很强的征兆: chapters/ch19-strong-trend.md
+  - 第20章 两条腿形态: chapters/ch20-two-legged.md
+  - 第21章 尖峰和通道趋势: chapters/ch21-spike-channel.md
+  - 第22章 趋势型交易区间日: chapters/ch22-trending-trading-range.md
+  - 第23章 开盘起趋势: chapters/ch23-opening-trend.md
+  - 第24章 反转日: chapters/ch24-reversal-days.md
+  - 第25章 趋势恢复日: chapters/ch25-trend-resumption.md
+  - 第26章 台阶形态: chapters/ch26-stair-pattern.md
+  - 作者简介: chapters/ch99a-author-bio.md
+  - 网站简介: chapters/ch99b-website.md

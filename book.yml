@@ -1,0 +1,89 @@
+source: uploaded_result
+
+mineru_root: resources/mineru
+docs_out: docs
+
+volume_uid: al-brooks-vol1
+
+toc_max_page: 0
+allow_missing_boundaries: true
+
+local_toolchain:
+  executable: mineru
+  args:
+    - -b
+    - pipeline
+  sources:
+    al-brooks-vol1: ../AL+brooks第一卷趋势篇.pdf
+
+plugins:
+  - qr_filter
+  - cjk_spacing
+
+chapters:
+  - slug: ch00a-preface
+    title: 译序
+  - slug: ch00b-dedication
+    title: 题献
+  - slug: ch00c-acknowledgments
+    title: 致谢
+  - slug: ch00d-terminology
+    title: 本书中所用的术语列表
+  - slug: ch00e-introduction
+    title: 序言
+  - slug: ch01-spectrum
+    title: 第1章 价格行为的频谱：极端趋势到极端交易区间
+  - slug: ch02-trend-bars
+    title: 第2章 趋势棒、十字星棒和高潮
+  - slug: ch03-breakout-trading-range
+    title: 第3章 突破、交易区间、测试和反转
+  - slug: ch04-bar-basics
+    title: 第4章 棒线基础：信号棒、入场棒、架构和K线形态
+  - slug: ch05-reversal-bars
+    title: 第5章 信号棒：反转棒
+  - slug: ch06-signal-bars-other
+    title: 第6章 信号棒：其他类型
+  - slug: ch07-outside-bars
+    title: 第7章 外包棒
+  - slug: ch08-close-importance
+    title: 第8章 棒线收盘价的重要性
+  - slug: ch09-etf
+    title: 第9章 交易所交易基金和倒数图表
+  - slug: ch10-second-entry
+    title: 第10章 二次入场
+  - slug: ch11-late-missed-entry
+    title: 第11章 迟到的和错过的入场
+  - slug: ch12-pattern-evolution
+    title: 第12章 形态演变
+  - slug: ch13-trend-lines
+    title: 第13章 趋势线
+  - slug: ch14-trend-channel-lines
+    title: 第14章 趋势通道线
+  - slug: ch15-channels
+    title: 第15章 通道
+  - slug: ch16-micro-channels
+    title: 第16章 微型通道
+  - slug: ch17-horizontal-lines
+    title: 第17章 水平线：波段点和其他关键价位
+  - slug: ch18-trend-trading
+    title: 第18章 趋势交易范例
+  - slug: ch19-strong-trend
+    title: 第19章 趋势很强的征兆
+  - slug: ch20-two-legged
+    title: 第20章 两条腿形态
+  - slug: ch21-spike-channel
+    title: 第21章　尖峰和通道趋势
+  - slug: ch22-trending-trading-range
+    title: 第22章 趋势型交易区间日
+  - slug: ch23-opening-trend
+    title: 第23章 开盘起趋势和小幅回撤趋势
+  - slug: ch24-reversal-days
+    title: 第24章 反转日
+  - slug: ch25-trend-resumption
+    title: 第25章 趋势恢复日
+  - slug: ch26-stair-pattern
+    title: 第26章 台阶形态：宽通道趋势
+  - slug: ch99a-author-bio
+    title: 作者简介
+  - slug: ch99b-website
+    title: 网站简介
